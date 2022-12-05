@@ -1,4 +1,4 @@
-|   Sl.No.  |       USN no         |           Name          |    Mobile No    |
+|   Sl.No.  |       USN No.        |           Name          |    Mobile No.   |
 |-----------|----------------------|-------------------------|-----------------|
 |     1     |    01fe22bcv002      |      Nitish Hiremath    |    9686245591   |
 |     2     |    01fe22bme048      |        Anoop Patil      |    9561976806   |
