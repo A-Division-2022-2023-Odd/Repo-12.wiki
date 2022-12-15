@@ -32,34 +32,34 @@ more than 2kgs and it shall have the dimensions of 2 * 2 * 2ft. The budget can r
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi-automatic                                    |
 
 ## 3.2 Objectives to build a Robot:
-|Sl no |        Questions                       |
-|------|----------------------------------------|
-|   1  |  What kind of Bot are you looking for? | 
-|   2  | Should it be portable or stationary?   | 
-|   3  |  What will be the source of power?     |
-|   4  | Do you want the bot to look decorative?|
-|   5  | Should the bot be hygenic?             |
-|   6  | Do you want it to be fully automatic?  |
+|Sl no |        Questions                       |      Answers              |
+|------|----------------------------------------|--------------------------|
+|   1  |  What kind of Bot are you looking for? | A Pujari bot that can perform at least one work in place of Pujari|
+|   2  | Should it be portable or stationary?   | Portable                                          |
+|   3  |  What will be the source of power?     |Power Supply   |
+|   4  | Do you want the bot to look decorative?|It should be attractive  |
+|   5  | Should the bot be hygenic?             |Yes |
+|   6  | Do you want it to be fully automatic?  |No, it should be semi-automatic   | 
 
 ## 3.3 Identifying the Functions :
-|Sl no |        Questions                                              |
-|------|---------------------------------------------------------------|
-|   1  | What do you expect from this Bot?                             | 
-|   2  | What is the process?                                          | 
-|   3  |  Do you need any indications after the process gets completed?|
-|   4  |Within what time should the process start?                     |
-|   5  |Do you want to recollect the ingredients after pouring?        |
-|   6  | Do you want any additional tasks to perform?                  |
+|Sl no |        Questions                                              |    Answer      |
+|------|---------------------------------------------------------------|----------------|
+|   1  | What do you expect from this Bot?                             | No, it should be semi-automatic|
+|   2  | What is the process?                                          | Water should be poured after pouring each ingredient.|
+|   3  |  Do you need any indications after the process gets completed?|Yes |
+|   4  |Within what time should the process start?                     |After the user input |
+|   5  |Do you want to recollect the ingredients after pouring?        |Yes.|   
+|   6  | Do you want any additional tasks to perform?                  |Playing devotional songs in the background.|
 
 ## 3.4 Identifying the Constraints :
 
-|Sl no |        Questions                                                         |
-|------|--------------------------------------------------------------------------|
-|   1  | How many ingredients are used to do abhiseka?                             | 
-|   2  |The ingredients should be poured individually or should they be mixed up? | 
-|   3  |  How long should it take to complete the process?                        |
-|   4  |What are the required dimensions?                                         |
-|   5  |How much should it weigh?                                                 |
-|   6  | Within what time should the bot be ready to use?                         |
-|   7  |  What is your budget for this bot?                                       |                           
+|Sl no |        Questions                                                         |        Answer     |
+|------|--------------------------------------------------------------------------|-------------------|
+|   1  | How many ingredients are used to do abhiseka?                             | 5 ingredients  |
+|   2  |The ingredients should be poured individually or should they be mixed up? | Individually   |
+|   3  |  How long should it take to complete the process?                        |Within 5min   |
+|   4  |What are the required dimensions?                                         |  2 * 2 * 2 ft |
+|   5  |How much should it weigh?                                                 |Not more than 2kg |   
+|   6  | Within what time should the bot be ready to use?                         |Within 3 months|
+|   7  |  What is your budget for this bot?                                       |Not exceeding 5000Rs |                            
                                                               
