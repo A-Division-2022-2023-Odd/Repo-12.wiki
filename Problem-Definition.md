@@ -54,7 +54,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 
 |Sl no |        Questions                                                         |
 |------|--------------------------------------------------------------------------|
-|   1  | How many ingredients are used to do abhiseka                             | 
+|   1  | How many ingredients are used to do abhiseka?                             | 
 |   2  |The ingredients should be poured individually or should they be mixed up? | 
 |   3  |  How long should it take to complete the process?                        |
 |   4  |What are the required dimensions?                                         |
