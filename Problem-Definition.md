@@ -49,3 +49,16 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |   4  |Within what time should the process start?                     |
 |   5  |Do you want to recollect the ingredients after pouring?        |
 |   6  | Do you want any additional tasks to perform?                  |
+
+# Identifying the Constraints :
+
+|Sl no |        Questions                                                         |
+|------|--------------------------------------------------------------------------|
+|   1  | How many ingredients are used to do abhiseka                             | 
+|   2  |The ingredients should be poured individually or should they be mixed up? | 
+|   3  |  How long should it take to complete the process?                        |
+|   4  |What are the required dimensions?                                         |
+|   5  |How much should it weigh?                                                 |
+|   6  | Within what time should the bot be ready to use?                         |
+|   7  |  What is your budget for this bot?                                       |                           
+                                                              
