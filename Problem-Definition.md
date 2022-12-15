@@ -39,3 +39,13 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |   4  | Do you want the bot to look decorative?|
 |   5  | Should the bot be hygenic?             |
 |   6  | Do you want it to be fully automatic?  |
+
+# Identifying the Functions :
+|Sl no |        Questions                                              |
+|------|---------------------------------------------------------------|
+|   1  | What do you expect from this Bot?                             | 
+|   2  | What is the process?                                          | 
+|   3  |  Do you need any indications after the process gets completed?|
+|   4  |Within what time should the process start?                     |
+|   5  |Do you want to recollect the ingredients after pouring?        |
+|   6  | Do you want any additional tasks to perform?                  |
