@@ -1,12 +1,12 @@
-# Need Statement
+# 1. Need Statement
 A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for bot which would reduce thier work.
 
-# Problem Definition
+# 2.Problem Definition
 Design a semi-automatic Pujari Bot which can do Abhisheka of an idol where each of the five ingredients is poured one after the other. The system should
 include the recollection of the poured ingredients. There can be devotional music playing in the background. The bot should be portable and shall weigh not
 more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range up to Rs5000 only and it should be ready within 3 months.
 
-
+# 3.1  Question and Answer
 
 | Slno |              Questions                                                 |    Answers                                                        |                      
 |------|------------------------------------------------------------------------|-------------------------------------------------------------------|
@@ -30,7 +30,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |  18  |Should the bot be hygenic?                                              |Yes                                                                |
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi automatic                                    |
 
-# Objectives to build a bot
+# 3.2 Objectives to build a bot
 |Sl no |        Questions                       |
 |------|----------------------------------------|
 |   1  |  What kind of Bot are you looking for? | 
@@ -40,7 +40,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |   5  | Should the bot be hygenic?             |
 |   6  | Do you want it to be fully automatic?  |
 
-# Identifying the Functions :
+# 3.3 Identifying the Functions :
 |Sl no |        Questions                                              |
 |------|---------------------------------------------------------------|
 |   1  | What do you expect from this Bot?                             | 
@@ -50,7 +50,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |   5  |Do you want to recollect the ingredients after pouring?        |
 |   6  | Do you want any additional tasks to perform?                  |
 
-# Identifying the Constraints :
+# 3.4 Identifying the Constraints :
 
 |Sl no |        Questions                                                         |
 |------|--------------------------------------------------------------------------|
