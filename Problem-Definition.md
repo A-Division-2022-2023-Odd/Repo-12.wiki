@@ -1,17 +1,17 @@
 # Robot For Abhisekha
-## 1. Need Statement
-A temple has many devotees visiting each day. Due to increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need for bot which would reduce thier work.
+## 1. Need Statement :
+A temple has many devotees visiting each day. Due to the increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need of a bot which would reduce their work.
 
-## 2.Problem Definition
+## 2.Problem Definition:
 Design a semi-automatic Pujari Bot which can do Abhisheka of an idol where each of the five ingredients is poured one after the other. The system should
 include the recollection of the poured ingredients. There can be devotional music playing in the background. The bot should be portable and shall weigh not
 more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range up to Rs5000 only and it should be ready within 3 months.
 
-## 3.1  Question and Answer
+## 3.1  Question and Answer :
 
 | Slno |              Questions                                                 |    Answers                                                        |                      
 |------|------------------------------------------------------------------------|-------------------------------------------------------------------|
-|  1   | What kind of Bot are you looking for?                                  |A Pujari bot which can perform at least one work in place of Pujari|
+|  1   | What kind of Bot are you looking for?                                  |A Pujari bot that can perform at least one work in place of Pujari|
 |  2   | What do you expect from this Bot?                                      |Doing Abhisheka of a sculpture                                     |
 |  3   | How many ingredients are used to do abhiseka                           |5 ingredients                                                      |
 |  4   | The ingredients should be poured individually or should they be mixed up?|Individually                                                       |
@@ -31,7 +31,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |  18  |Should the bot be hygenic?                                              |Yes                                                                |
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi-automatic                                    |
 
-## 3.2 Objectives to build a bot
+## 3.2 Objectives to build a Robot:
 |Sl no |        Questions                       |
 |------|----------------------------------------|
 |   1  |  What kind of Bot are you looking for? | 
