@@ -8,7 +8,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 
 
 
-| Slno |              Questions                                                 |    Answers                                                        |
+| Slno |              Questions                                                 |    Answers                                                        |                      
 |------|------------------------------------------------------------------------|-------------------------------------------------------------------|
 |  1   | What kind of Bot are you looking for?                                  |A Pujari bot which can perform atleast one work in place of Pujari |
 |  2   | What do you expect from this Bot?                                      |Doing Abhisheka of a sculpture                                     |
@@ -29,3 +29,5 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |  17  |Do you want the bot to look decorative?                                 |It should be attractive                                            |
 |  18  |Should the bot be hygenic?                                              |Yes                                                                |
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi automatic                                    |
+
+# Objectives to build a bot
