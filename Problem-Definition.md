@@ -8,24 +8,24 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 
 
 
-| Slno |              Questions                                                 |
-|------|------------------------------------------------------------------------|
-|  1   | What kind of Bot are you looking for?                                  |
-|  2   | What do you expect from this Bot?                                      |
-|  3   | How many ingredients are used to do abhiseka                           |
-|  4   | The ingredients should be poured individually or should it be mixed up?|
-|  5   | What is the process?                                                   |
-|  6   | How long should it take to complete the process?                       |
-|  7   |What are the required dimensions?                                       |
-|  8   |How much should it weigh?                                               |
-|  9   |Should it be portable or stationary?                                    |
-|  10  |Do you need any indications after the process gets completed?           |
-|  11  |Within what time should the process start?                              |
-|  12  |Do you want to recollect the ingredients after pouring?                 |
-|  13  |Do you want any additional tasks to perform?                            |
-|  14  |What will be the source of power?                                       |
-|  15  |Within what time should the bot be ready to use?                        |
-|  16  |What is your budget for this bot?                                       |
-|  17  |Do you want the bot to look decorative?                                 |
-|  18  |Should the bot be hygenic?                                              |
-|  19  |Do you want it to be fully automatic?                                   |
+| Slno |              Questions                                                 |    Answers                                                        |
+|------|------------------------------------------------------------------------|-------------------------------------------------------------------|
+|  1   | What kind of Bot are you looking for?                                  |A Pujari bot which can perform atleast one work in place of Pujari |
+|  2   | What do you expect from this Bot?                                      |Doing Abhisheka of a sculpture                                     |
+|  3   | How many ingredients are used to do abhiseka                           |5 ingredients                                                      |
+|  4   | The ingredients should be poured individually or should it be mixed up?|Individually                                                       |
+|  5   | What is the process?                                                   |Water should be poured after pouring each ingredient.              |
+|  6   | How long should it take to complete the process?                       |Within 5min                                                        |
+|  7   |What are the required dimensions?                                       |2*2*2 ft                                                           |
+|  8   |How much should it weigh?                                               |Not more than 2kg                                                  |
+|  9   |Should it be portable or stationary?                                    |Portable                                                           |
+|  10  |Do you need any indications after the process gets completed?           |Yes                                                                |
+|  11  |Within what time should the process start?                              |After the user input                                               |
+|  12  |Do you want to recollect the ingredients after pouring?                 |Yes                                                                |
+|  13  |Do you want any additional tasks to perform?                            |Playing devotional songs in background                             | 
+|  14  |What will be the source of power?                                       |Power Supply                                                       |
+|  15  |Within what time should the bot be ready to use?                        |Within 3 months                                                    |
+|  16  |What is your budget for this bot?                                       |Not exceeding 5000Rs                                               |
+|  17  |Do you want the bot to look decorative?                                 |It should be attractive                                            |
+|  18  |Should the bot be hygenic?                                              |Yes                                                                |
+|  19  |Do you want it to be fully automatic?                                   |No, it should be semi automatic                                    |
