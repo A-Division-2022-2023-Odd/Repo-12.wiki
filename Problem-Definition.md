@@ -31,3 +31,11 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi automatic                                    |
 
 # Objectives to build a bot
+|Sl no |        Questions                       |
+|------|----------------------------------------|
+|   1  |  What kind of Bot are you looking for? | 
+|   2  | Should it be portable or stationary?   | 
+|   3  |  What will be the source of power?     |
+|   4  | Do you want the bot to look decorative?|
+|   5  | Should the bot be hygenic?             |
+|   6  | Do you want it to be fully automatic?  |
