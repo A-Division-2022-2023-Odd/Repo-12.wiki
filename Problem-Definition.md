@@ -1,11 +1,11 @@
 # Robot For Abhisekha
 ## 1. Need Statement :
-A temple has many devotees visiting each day. Due to the increasing no of visitors, it has become difficult to serve theertha and prasadam so the temple priests are in need of a bot which would reduce their work.
+A temple needs a mechanical system that can help to do Abhisheka of an idol.
 
 ## 2.Problem Definition:
 Design a semi-automatic Pujari Bot which can do Abhisheka of an idol where each of the five ingredients is poured one after the other. The system should
 include the recollection of the poured ingredients. There can be devotional music playing in the background. The bot should be portable and shall weigh not
-more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range up to Rs5000 only and it should be ready within 3 months.
+more than 2kgs and it shall have the dimensions of 2 * 2 * 2ft. The budget can range up to Rs5000 only and it should be ready within 3 months.
 
 ## 3.1  Question and Answer :
 
@@ -17,7 +17,7 @@ more than 2kgs and it shall have the dimensions of 2*2*2ft. The budget can range
 |  4   | The ingredients should be poured individually or should they be mixed up?|Individually                                                       |
 |  5   | What is the process?                                                   |Water should be poured after pouring each ingredient.              |
 |  6   | How long should it take to complete the process?                       |Within 5min                                                        |
-|  7   |What are the required dimensions?                                       |2*2*2 ft                                                           |
+|  7   |What are the required dimensions?                                       |2 * 2 * 2 ft                                                        |
 |  8   |How much should it weigh?                                               |Not more than 2kg                                                  |
 |  9   |Should it be portable or stationary?                                    |Portable                                                           |
 |  10  |Do you need any indications after the process gets completed?           |Yes                                                                |
