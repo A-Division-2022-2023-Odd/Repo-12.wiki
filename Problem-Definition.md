@@ -1,13 +1,8 @@
 # Robot For Abhisekha
-## 1. Need Statement :
+## 1. NEED STATEMENT :
 A temple needs a mechanical system that can help to do Abhisheka of an idol.
 
-## 2.Problem Definition:
-Design a semi-automatic Pujari Bot which can do Abhisheka of an idol where each of the five ingredients is poured one after the other. The system should
-include the recollection of the poured ingredients. There can be devotional music playing in the background. The bot should be portable and shall weigh not
-more than 2kgs and it shall have the dimensions of 2 * 2 * 2ft. The budget can range up to Rs5000 only and it should be ready within 3 months.
-
-## 3.1  Question and Answer :
+## 2.  QUESTION AND ANSWER:
 
 | Slno |              Questions                                                 |    Answers                                                        |                      
 |------|------------------------------------------------------------------------|-------------------------------------------------------------------|
@@ -31,35 +26,47 @@ more than 2kgs and it shall have the dimensions of 2 * 2 * 2ft. The budget can r
 |  18  |Should the bot be hygenic?                                              |Yes                                                                |
 |  19  |Do you want it to be fully automatic?                                   |No, it should be semi-automatic                                    |
 
-## 3.2 Objectives to build a Robot:
-|Sl no |        Questions                       |      Answers              |
-|------|----------------------------------------|--------------------------|
-|   1  |  What kind of Bot are you looking for? | A Pujari bot that can perform at least one work in place of Pujari|
-|   2  | Should it be portable or stationary?   | Portable                                          |
-|   3  |  What will be the source of power?     |Power Supply   |
-|   4  | Do you want the bot to look decorative?|It should be attractive  |
-|   5  | Should the bot be hygenic?             |Yes |
-|   6  | Do you want it to be fully automatic?  |No, it should be semi-automatic   | 
+## 3. IDENTIFYING CLIENT'S OBJECTIVES 
+|Sl no |        Objectives                       |   
+|------|----------------------------------------|
+|   1  | A bot that can do any one work in the place of Pujari|
+|   2  | It should be a semi-automatic bot |
+|   3  | It should be portable  |
+|   4  | It must be attractive |
+|   5  | It needs to be Hygienic |
+ ### Objectives 1:
+    The Bot must be able to do any one of the work done by the Pujari. It should have a semi-automatic interface, it must be portable and moreover, it 
+    needs to look attractive as well as maintain it's hygiene.
 
-## 3.3 Identifying the Functions :
-|Sl no |        Questions                                              |    Answer      |
-|------|---------------------------------------------------------------|----------------|
-|   1  | What do you expect from this Bot?                             | No, it should be semi-automatic|
-|   2  | What is the process?                                          | Water should be poured after pouring each ingredient.|
-|   3  |  Do you need any indications after the process gets completed?|Yes |
-|   4  |Within what time should the process start?                     |After the user input |
-|   5  |Do you want to recollect the ingredients after pouring?        |Yes.|   
-|   6  | Do you want any additional tasks to perform?                  |Playing devotional songs in the background.|
 
-## 3.4 Identifying the Constraints :
+## 4. IDENTIFYING THE CONSTRAINTS :
 
-|Sl no |        Questions                                                         |        Answer     |
-|------|--------------------------------------------------------------------------|-------------------|
-|   1  | How many ingredients are used to do abhiseka?                             | 5 ingredients  |
-|   2  |The ingredients should be poured individually or should they be mixed up? | Individually   |
-|   3  |  How long should it take to complete the process?                        |Within 5min   |
-|   4  |What are the required dimensions?                                         |  2 * 2 * 2 ft |
-|   5  |How much should it weigh?                                                 |Not more than 2kg |   
-|   6  | Within what time should the bot be ready to use?                         |Within 3 months|
-|   7  |  What is your budget for this bot?                                       |Not exceeding 5000Rs |                            
-                                                              
+|Sl no |        Constraints                                                 |
+|------|------------------------------------------------------------------|
+|   1  | Pouring 6 ingredients|
+|   2  | Ingredients must be poured individually|
+|   3  | Process should complete within 5 minutes|
+|   4  | Dimensions of 2*2*2 |
+|   5  | Weight, less than 2kgs|
+|   6  | Time period to complete the project is 3months|
+|   7  | Budget shall not exceed Rs.5000 |
+### Constraints 2:
+    The Bot shall be able to pour only 6 ingredients individually and it must be completed within 5 minutes. It can have the dimensions of 2*2*2 and 
+    it's weight must be less than 2kgs. The time given to complete the project is 3 months and it's budget ranges upto 5000Rs.
+
+## 5. ESTABLISHING FUNCTIONS:
+|Sl no |        Functions                                        |
+|------|---------------------------------------------------------|
+|   1  | The Bot should do Abhisheka of an idol                  |
+|   2  | It should start quickly after the user input            |
+|   3  | It must pour water after pouring each ingredient        |
+|   4  | Provide indication after completion of the process      |
+|   5  | It should recollect all the poured ingredients          |
+|   6  | It shall play some devotional music in the background   |
+### Functions 3:
+    The Bot should perform Abisheka of an idol wherein water is to be poured after pouring each ingredient. The bot should start quickly after recieving 
+    user input and it should provide indications after completing the work. It should also be able to recollect the poured ingredints. Apart from this 
+    it shall play a devotional music in the background.
+   
+    
+                                        
