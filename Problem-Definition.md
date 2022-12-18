@@ -8,7 +8,7 @@ A temple needs a mechanical system that can help to do Abhisheka of an idol.
 |------|------------------------------------------------------------------------|-------------------------------------------------------------------|
 |  1   | What kind of Bot are you looking for?                                  |A Pujari bot that can perform at least one work in place of Pujari|
 |  2   | What do you expect from this Bot?                                      |Doing Abhisheka of a sculpture                                     |
-|  3   | How many ingredients are used to do abhiseka ?                          |5 ingredients                                                      |
+|  3   | How many ingredients are used to do abhiseka ?                          |6 ingredients                                                      |
 |  4   | The ingredients should be poured individually or should they be mixed up?|Individually                                                       |
 |  5   | What is the process?                                                   |Water should be poured after pouring each ingredient.              |
 |  6   | How long should it take to complete the process?                       |Within 5min                                                        |
